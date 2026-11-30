@@ -8,7 +8,7 @@ Zeitraum.
 
 Getrackt wird auf jedem Server, nur die Firing Range nicht.
 
-Aktuelle Version: **0.1.45** (frühe Fassung, Fehler sind möglich).
+Aktuelle Version: **0.1.46** (frühe Fassung, Fehler sind möglich).
 
 ## Wichtig: Anti-Cheat
 
@@ -39,6 +39,9 @@ PowerShell vergleichen mit `Get-FileHash WardogsTracker.exe`.
 
 Das Tray-Symbol (Fadenkreuz) hat ein Menü: Dashboard öffnen, Pausieren, Datenordner öffnen,
 Beenden. Das Dashboard läuft unter <http://127.0.0.1:8765/>, nur auf dem eigenen Rechner.
+
+Die Oberfläche gibt es auf Deutsch und Englisch, umschalten unter **Einstellungen > Sprache /
+Language**. Beim ersten Start nimmt der Tracker die Sprache von Windows.
 
 Waffen erkennt der Tracker am Killfeed-Symbol. In der Waffentabelle ordnet man jedem Symbol eine
 Waffe oder Fahrzeuggruppe zu, gleiche Zuordnung fasst Symbole zusammen.
@@ -122,8 +125,11 @@ process, but Wardogs uses anti-cheat: **use at your own risk**.
    anyway**.
 2. On first start the dashboard shows the terms of use. The tracker only starts counting after
    you click **Accept**; **Decline** quits it.
-3. Enter your in-game player name under **Einstellungen** (settings). Game language must be
+3. Enter your in-game player name under **Settings**. Game language must be
    English.
+
+The interface is available in English and German. On first start it follows your Windows
+language, switch anytime under **Settings > Sprache / Language**.
 
 All data stays on your PC in `%LOCALAPPDATA%\WardogsTracker`. The tracker only contacts GitHub
 (updates), MetaForge (weapon data) and, if you link it, the Discord bot. Free for private,
